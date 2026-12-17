@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-16T18:42:57",
+  "date": "2026-12-17T13:40:01",
   "source_plugin": "B:\\UnrealEngine5_Projects\\_repos7\\MonkeyGolf\\MonkeyGolf\\VRMonkeyGolf\\Plugins\\PCGUtils",
-  "source_branch": "main",
-  "source_commit": "b3a9d7afd5cc66caeb523bae7599557157f630bc",
+  "source_branch": "rename/pcgkitchen",
+  "source_commit": "18ef962694877badca58f4262c97fb1e1f2248a3",
   "source_had_uncommitted_changes": true,
   "engine_build_id": "55116800",
   "platform": "Win64",
-  "modules": ["PCGUtils", "PCGUtilsComponents", "PCGUtilsCore", "PCGUtilsDataCache", "PCGUtilsDynMesh", "PCGUtilsDynMeshCore", "PCGUtilsEditor", "PCGUtilsFracture", "PCGUtilsGeometryCollection", "PCGUtilsModifiers", "PCGUtilsNiagara", "PCGUtilsPainter", "PCGUtilsSelectors", "PCGUtilsTextures", "PCGUtilsTexturesShaders", "PCGUtilsVoxel"],
+  "modules": ["PCGKitchen", "PCGKitchenComponents", "PCGKitchenCore", "PCGKitchenDataCache", "PCGKitchenDynMesh", "PCGKitchenDynMeshCore", "PCGKitchenEditor", "PCGKitchenFracture", "PCGKitchenGeometryCollection", "PCGKitchenModifiers", "PCGKitchenNiagara", "PCGKitchenPainter", "PCGKitchenSelectors", "PCGKitchenTextures", "PCGKitchenTexturesShaders", "PCGKitchenVoxel"],
   "editor_dll_count": 16,
-  "content_file_count": 41,
+  "content_file_count": 32,
   "cpp_file_count": 0,
-  "previous_plugin_backup": "B:\\_PCGUtilsRelease\\20261216\\Backups\\ExamplePlugin_20261216_183555"
+  "previous_plugin_backup": "B:\\_PCGUtilsRelease\\20261217\\Backups\\ExamplePlugin_20261217_133333"
 }

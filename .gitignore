@@ -79,4 +79,5 @@ DerivedDataCache/*
 !Plugins/PCGUtils/
 !Plugins/PCGUtils/**
 /Plugins/PCGUtils
+/Plugins/PCGKitchen
 MuseumLayout.xlsx
