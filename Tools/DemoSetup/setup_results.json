@@ -1,0 +1,213 @@
+{
+  "verified_at": "2026-11-18",
+  "scope": "Museum presentation shells only",
+  "levels": [
+    {
+      "level": "/Game/Examples/DynMesh/L_DynMesh",
+      "stations": [
+        {
+          "title Text": "01  Build & Combine Meshes",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        },
+        {
+          "title Text": "02  Remesh & Self Union",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        },
+        {
+          "title Text": "03  Selections & Vertex Painting",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        },
+        {
+          "title Text": "04  Mesh Sampling",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        },
+        {
+          "title Text": "05  BakeMesh & PreBake Overrides",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        }
+      ],
+      "actor_paths": [
+        "/Game/Examples/DynMesh/L_DynMesh.L_DynMesh:PersistentLevel.BP_DemoDisplay_C_0",
+        "/Game/Examples/DynMesh/L_DynMesh.L_DynMesh:PersistentLevel.BP_DemoDisplay_C_1",
+        "/Game/Examples/DynMesh/L_DynMesh.L_DynMesh:PersistentLevel.BP_DemoDisplay_C_2",
+        "/Game/Examples/DynMesh/L_DynMesh.L_DynMesh:PersistentLevel.BP_DemoDisplay_C_3",
+        "/Game/Examples/DynMesh/L_DynMesh.L_DynMesh:PersistentLevel.BP_DemoDisplay_C_4"
+      ],
+      "capture_views": [
+        {
+          "title": "01  Build & Combine Meshes",
+          "location": {
+            "x": 2400,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        },
+        {
+          "title": "02  Remesh & Self Union",
+          "location": {
+            "x": 5000,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        },
+        {
+          "title": "03  Selections & Vertex Painting",
+          "location": {
+            "x": 7600,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        },
+        {
+          "title": "04  Mesh Sampling",
+          "location": {
+            "x": 10200,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        },
+        {
+          "title": "05  BakeMesh & PreBake Overrides",
+          "location": {
+            "x": 12800,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        }
+      ]
+    },
+    {
+      "level": "/Game/Examples/CoreUtilities/L_CoreUtilities",
+      "stations": [
+        {
+          "title Text": "01  PCG Actor & Markers",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        },
+        {
+          "title Text": "02  Splines & Shape Paths",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        },
+        {
+          "title Text": "03  Volumes & Mesh Brushes",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        },
+        {
+          "title Text": "04  Static Mesh & ISM Data",
+          "pCGDemoGraph": "None",
+          "width": 22,
+          "depth": 14,
+          "height": 6
+        }
+      ],
+      "actor_paths": [
+        "/Game/Examples/CoreUtilities/L_CoreUtilities.L_CoreUtilities:PersistentLevel.BP_DemoDisplay_C_0",
+        "/Game/Examples/CoreUtilities/L_CoreUtilities.L_CoreUtilities:PersistentLevel.BP_DemoDisplay_C_1",
+        "/Game/Examples/CoreUtilities/L_CoreUtilities.L_CoreUtilities:PersistentLevel.BP_DemoDisplay_C_2",
+        "/Game/Examples/CoreUtilities/L_CoreUtilities.L_CoreUtilities:PersistentLevel.BP_DemoDisplay_C_3"
+      ],
+      "capture_views": [
+        {
+          "title": "01  PCG Actor & Markers",
+          "location": {
+            "x": 2400,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        },
+        {
+          "title": "02  Splines & Shape Paths",
+          "location": {
+            "x": 5000,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        },
+        {
+          "title": "03  Volumes & Mesh Brushes",
+          "location": {
+            "x": 7600,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        },
+        {
+          "title": "04  Static Mesh & ISM Data",
+          "location": {
+            "x": 10200,
+            "y": -1000,
+            "z": 500
+          },
+          "rotation": {
+            "pitch": -5,
+            "yaw": 90,
+            "roll": 0
+          }
+        }
+      ]
+    }
+  ]
+}

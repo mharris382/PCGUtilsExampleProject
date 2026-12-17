@@ -70,6 +70,13 @@ Saved/*
 # Compiled source files for the engine to use
 Intermediate/*
 Plugins/**/Intermediate/*
+Plugins/PCGUtils/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Ship the precompiled PCGUtils distribution with the Blueprint-only examples.
+!Plugins/PCGUtils/
+!Plugins/PCGUtils/**
+/Plugins/PCGUtils
+MuseumLayout.xlsx

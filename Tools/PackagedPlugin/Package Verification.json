@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-21",
+  "source_branch": "main",
+  "experimental_ref_unchanged": "32cf97a8532bb8f0d80bd9d17102efc13227298b",
+  "retired_modules": [
+    "PCGUtilsChaosCache",
+    "PCGUtilsMaterialCache",
+    "PCGUtilsSimulation"
+  ],
+  "retained_modules": [
+    "PCGUtils",
+    "PCGUtilsCore",
+    "PCGUtilsDataCache",
+    "PCGUtilsDynMesh",
+    "PCGUtilsEditor",
+    "PCGUtilsFracture",
+    "PCGUtilsPainter",
+    "PCGUtilsTextures",
+    "PCGUtilsTexturesShaders",
+    "PCGUtilsVoxel"
+  ],
+  "engine_version": "5.8.4",
+  "engine_build_id": "55116800",
+  "platform": "Win64",
+  "configurations_built": [
+    "UnrealEditor Development",
+    "UnrealGame Development",
+    "UnrealGame Shipping"
+  ],
+  "build": "UAT BuildPlugin passed; adaptive unity disabled",
+  "passed_tests": [
+    "PCGUtils.DynMesh.Array.CountRelativeOffset",
+    "PCGUtils.DynMesh.Array.PerfectBoundsFit",
+    "PCGUtils.DynMesh.Array.PinContract",
+    "PCGUtils.DynMesh.Decimate.Planar.AngleLimit",
+    "PCGUtils.DynMesh.Decimate.Planar.Box",
+    "PCGUtils.DynMesh.Decimate.Planar.CompareWithSimplifyPlanar",
+    "PCGUtils.DynMesh.Decimate.Planar.DelimitAndSelection",
+    "PCGUtils.DynMesh.Decimate.UnSubdivide.Box",
+    "PCGUtils.DynMesh.Decimate.UnSubdivide.Grid",
+    "PCGUtils.DynMesh.Decimate.CurvedInput",
+    "PCGUtils.DynMesh.Decimate.Node.DataShorthand",
+    "PCGUtils.DynMesh.Mirror.Geometry",
+    "PCGUtils.DynMesh.Painter.Distance.BlendAndFalloff",
+    "PCGUtils.DynMesh.Painter.Distance.Defaults",
+    "PCGUtils.DynMesh.Painter.Distance.GridMatchesBruteForce",
+    "PCGUtils.DynMesh.Painter.Distance.Operation",
+    "PCGUtils.DynMesh.Painter.Distance.Range",
+    "PCGUtils.DynMesh.Painter.Distance.ShapesAndTypes",
+    "PCGUtils.DynMesh.ParallelInputs.AsyncFlagsCleared",
+    "PCGUtils.DynMesh.ParallelInputs.Gates",
+    "PCGUtils.DynMesh.ParallelInputs.MatchesSerial",
+    "PCGUtils.DynMesh.TopologyResult.BevelFaces",
+    "PCGUtils.DynMesh.TopologyResult.ExtrudeInsetExtrudeImmediateAndBuilder",
+    "PCGUtils.DynMesh.TopologyResult.ExtrudePerFaceNormalMovesEachFaceAlongItsOwnNormal",
+    "PCGUtils.DynMesh.TopologyResult.ExtrudeRegionsAndOwnership",
+    "PCGUtils.DynMesh.TopologyResult.MissingAndEmptySelections",
+    "PCGUtils.DynMesh.TopologyResult.NamesPinsAndMultipleMeshes",
+    "PCGUtils.DynMesh.TopologyResult.OptionalSelectorPin",
+    "PCGUtils.Palette.SearchContract"
+  ],
+  "example": {
+    "project": "B:\\UnrealEngine5_Projects\\_repos7\\MonkeyGolf\\PCGUtilsExampleProject",
+    "blueprint_only": true,
+    "plugin_loaded": true,
+    "retired_script_packages_absent": true,
+    "example_maps_loaded_without_resaving": [
+      "/Game/Examples/CoreUtilities/L_CoreUtilities",
+      "/Game/Examples/DynMesh/L_DynMesh"
+    ]
+  },
+  "installed": "B:\\UnrealEngine5_Projects\\_repos7\\MonkeyGolf\\PCGUtilsExampleProject\\Plugins\\PCGUtils",
+  "distribution": "B:\\_PCGUtilsRelease\\20261121\\BinaryDistribution\\PCGUtils",
+  "implementation_cpp_files": 0,
+  "project_modules": [],
+  "binary_bytes": 762043166,
+  "git_tracks_precompiled_plugin": true,
+  "known_followups": [
+    "Existing onboarding PlayerCharacter input mappings Turn, LookUp, MoveForward, MoveRight and LeftClick are absent; startup warns but succeeds.",
+    "Existing Python property/function name collisions produce two warnings.",
+    "Remaining graph curation and other release agenda items are separate from this module/package delivery."
+  ]
+}

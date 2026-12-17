@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "project_file": "B:/UnrealEngine5_Projects/_repos7/MonkeyGolf/PCGUtilsExampleProject/PCGUtilsExamples.uproject",
+  "scope": "Level presentation and titled demo-actor placeholders only; no demonstration graph or gameplay implementation.",
+  "preserve_existing_levels": true,
+  "framework_candidates": {
+    "overview": "/Game/L_Samples_Overview",
+    "room": "/Game/Onboarding/Global/DemoRoom/Blueprints/BP_DemoRoom",
+    "display": "/Game/Onboarding/Global/DemoRoom/Blueprints/BP_DemoDisplay",
+    "path_display": "/Game/Onboarding/Global/DemoRoom/Blueprints/BP_DemoDisplay_Paths",
+    "label": "/Game/Onboarding/Global/Blueprints/BP_Onboarding_LabelText",
+    "logo": "/Game/Onboarding/Global/DemoRoom/Meshes/PA_Logo_3D"
+  },
+  "layout_intent": {
+    "arrangement": "Reuse the existing museum room/display proportions after inspecting their bounds; spacious ordered stations with a clear screenshot approach.",
+    "lighting": "Reuse existing room lighting and exposure where suitable; validate readable signs in a lit viewport.",
+    "outliner": "Separate room presentation, numbered demo placeholders, and capture cameras.",
+    "demo_actor": "Reuse the existing display/authoring actor pattern; leave feature graphs unassigned or disabled rather than executing obsolete examples."
+  },
+  "levels": [
+    {
+      "package": "/Game/Examples/CoreUtilities/L_CoreUtilities",
+      "title": "PCGUtils | Core Utilities",
+      "stations": [
+        {"id": "01", "title": "PCG Actor & Markers", "description": "Reusable tools, automatic bounds and marker inputs."},
+        {"id": "02", "title": "Splines & Shape Paths", "description": "Author paths and read them into PCG."},
+        {"id": "03", "title": "Volumes & Mesh Brushes", "description": "Shape the inputs to your procedural tools."},
+        {"id": "04", "title": "Static Mesh & ISM Data", "description": "Read scene components and instances into PCG."}
+      ]
+    },
+    {
+      "package": "/Game/Examples/DynMesh/L_DynMesh",
+      "title": "PCGUtils | Dynamic Mesh",
+      "stations": [
+        {"id": "01", "title": "Build & Combine Meshes", "description": "Mesh inputs, builders and Boolean operations."},
+        {"id": "02", "title": "Remesh & Self Union", "description": "Prepare and refine procedural geometry."},
+        {"id": "03", "title": "Selections & Vertex Painting", "description": "Target and paint specific areas of a mesh."},
+        {"id": "04", "title": "Mesh Sampling", "description": "Sample individual meshes and combined sources."},
+        {"id": "05", "title": "BakeMesh & PreBake Overrides", "description": "Reuse a tool and specialize an individual bake."}
+      ]
+    }
+  ],
+  "validation": [
+    "Confirm the connected editor belongs to the example project before modifying it.",
+    "Inspect existing Blueprint properties and display bounds instead of guessing variable names or dimensions.",
+    "Preserve existing levels and any unsaved user work.",
+    "Verify one unique numbered station and correctly rendered title for each planned demo.",
+    "Check spacing, readable signs and screenshot camera framing in a lit viewport.",
+    "Save only explicitly created or modified setup assets, then reload to verify persistence."
+  ]
+}

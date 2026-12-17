@@ -14,6 +14,34 @@
 		{
 			"Name": "PCGExtendedToolkit",
 			"Enabled": true
+		},
+		{
+			"Name": "ModelContextProtocol",
+			"Enabled": true,
+			"Optional": true
+		},
+		{
+			"Name": "MCPClientToolset",
+			"Enabled": true,
+			"Optional": true
+		},
+		{
+			"Name": "EditorToolset",
+			"Enabled": true,
+			"Optional": true
+		},
+		{
+			"Name": "PCGToolset",
+			"Enabled": true,
+			"Optional": true
+		},
+		{
+			"Name": "PCGUtils",
+			"Enabled": true
+		},
+		{
+			"Name": "PCGExRamps",
+			"Enabled": true
 		}
 	]
 }

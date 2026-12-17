@@ -1,0 +1,81 @@
+{
+  "package": "B:\\_PCGUtilsRelease\\20261121\\CoordinateSpacesPackaged",
+  "distribution": "B:\\_PCGUtilsRelease\\20261121\\CoordinateSpacesBinary\\PCGUtils",
+  "installed": "B:\\UnrealEngine5_Projects\\_repos7\\MonkeyGolf\\PCGUtilsExampleProject\\Plugins\\PCGUtils",
+  "backup": "B:\\_PCGUtilsRelease\\20261121\\Backups\\BeforeCoordinateSpaces",
+  "engine_build_id": "55116800",
+  "modules": [
+    "PCGUtils",
+    "PCGUtilsCore",
+    "PCGUtilsDataCache",
+    "PCGUtilsDynMesh",
+    "PCGUtilsEditor",
+    "PCGUtilsFracture",
+    "PCGUtilsPainter",
+    "PCGUtilsTextures",
+    "PCGUtilsTexturesShaders",
+    "PCGUtilsVoxel"
+  ],
+  "precompiled": {
+    "Development": [
+      "PCGUtils",
+      "PCGUtilsCore",
+      "PCGUtilsDataCache",
+      "PCGUtilsDynMesh",
+      "PCGUtilsFracture",
+      "PCGUtilsPainter",
+      "PCGUtilsTextures",
+      "PCGUtilsTexturesShaders",
+      "PCGUtilsVoxel"
+    ],
+    "Shipping": [
+      "PCGUtils",
+      "PCGUtilsCore",
+      "PCGUtilsDataCache",
+      "PCGUtilsDynMesh",
+      "PCGUtilsFracture",
+      "PCGUtilsPainter",
+      "PCGUtilsTextures",
+      "PCGUtilsTexturesShaders",
+      "PCGUtilsVoxel"
+    ]
+  },
+  "preserved_example_content": true,
+  "verified_unchanged_content_files": 187,
+  "removed_obsolete_distribution_graph": "BakeMesh_Multi",
+  "development_graph_retained": true,
+  "source_cpp_count": 0,
+  "museum_graphs_migrated": false,
+  "independent_nonuniform_owner_fix": true,
+  "owner_frame_backup": "B:\\_PCGUtilsRelease\\20261121\\Backups\\BeforeIndependentOwnerFrame",
+  "owner_frame_updated_files": [
+    "Binaries/Win64/UnrealEditor-PCGUtilsDynMesh.dll",
+    "Binaries/Win64/UnrealEditor-PCGUtilsDynMesh.pdb",
+    "Intermediate/Build/Win64/x64/UnrealGame/Shipping/PCGUtilsDynMesh/Module.PCGUtilsDynMesh.3.cpp.obj",
+    "Intermediate/Build/Win64/x64/UnrealGame/Shipping/PCGUtilsDynMesh/Module.PCGUtilsDynMesh.5.cpp.obj",
+    "Intermediate/Build/Win64/x64/UnrealGame/Development/PCGUtilsDynMesh/Module.PCGUtilsDynMesh.3.cpp.obj",
+    "Intermediate/Build/Win64/x64/UnrealGame/Development/PCGUtilsDynMesh/Module.PCGUtilsDynMesh.5.cpp.obj"
+  ],
+  "cache_mode_ui_update": {
+    "date": "2026-11-22",
+    "subtitle": "Actor filter followed by Offline or Runtime",
+    "presets": [
+      "Get PCG Cache Data (Offline)",
+      "Get PCG Cache Data (Runtime)"
+    ],
+    "builds": [
+      "Editor Development",
+      "Game Development",
+      "Game Shipping"
+    ],
+    "changed_artifacts": [
+      "Binaries/Win64/UnrealEditor-PCGUtilsDataCache.dll",
+      "Binaries/Win64/UnrealEditor-PCGUtilsDataCache.pdb",
+      "Intermediate/Build/Win64/x64/UnrealGame/Shipping/PCGUtilsDataCache/Module.PCGUtilsDataCache.cpp.obj",
+      "Intermediate/Build/Win64/x64/UnrealGame/Development/PCGUtilsDataCache/Module.PCGUtilsDataCache.cpp.obj",
+      "Intermediate/Build/Win64/x64/UnrealEditor/Development/PCGUtilsDataCache/UnrealEditor-PCGUtilsDataCache.lib"
+    ],
+    "backup": "B:\\_PCGUtilsRelease\\20261121\\Backups\\BeforeCacheNodeModes",
+    "main_editor_rebuild_pending": true
+  }
+}
